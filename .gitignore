@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+data/
+models/*.npz
+.streamlit/secrets.toml
+/bloodmnist_conflicting_duplicate_train1018_test3126.png
+/output.png

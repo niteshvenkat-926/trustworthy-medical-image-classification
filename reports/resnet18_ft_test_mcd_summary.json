@@ -1,0 +1,17 @@
+{
+  "model": "resnet18_ft",
+  "split": "test",
+  "T": 30,
+  "seed": 42,
+  "smoke": false,
+  "n_images": 3421,
+  "dropout_layers_active": 1,
+  "bn_buffers_unchanged": true,
+  "reproducible": true,
+  "accuracy_deterministic": 0.9839228295819936,
+  "accuracy_mc_mean": 0.983338205203157,
+  "fraction_images_with_prediction_flip": 0.015492546039169833,
+  "mean_predictive_entropy_correct": 0.02291138842701912,
+  "mean_predictive_entropy_incorrect": 0.5172662734985352,
+  "median_mutual_information": 5.701098416466266e-06
+}

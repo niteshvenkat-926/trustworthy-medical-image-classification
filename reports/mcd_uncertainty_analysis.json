@@ -1,0 +1,124 @@
+{
+  "baseline_cnn": {
+    "accuracy": 0.9801401869158879,
+    "total_images": 1712,
+    "correct_predictions": 1678,
+    "incorrect_predictions": 34,
+    "prediction_flip_fraction": 0.053154205607476634,
+    "uncertainty_comparison": {
+      "predictive_entropy": {
+        "correct_predictions": {
+          "count": 1678,
+          "mean": 0.0885041207075119,
+          "std": 0.18326327204704285,
+          "median": 0.007212487980723381,
+          "p90": 0.29937514662742615,
+          "p95": 0.49730047583580017,
+          "p99": 0.86724454164505,
+          "minimum": 1.3866953807450955e-08,
+          "maximum": 1.4924404621124268
+        },
+        "incorrect_predictions": {
+          "count": 34,
+          "mean": 0.6719250679016113,
+          "std": 0.2840879559516907,
+          "median": 0.6818820238113403,
+          "p90": 0.9136126637458801,
+          "p95": 1.196295976638794,
+          "p99": 1.3446022272109985,
+          "minimum": 0.003489895723760128,
+          "maximum": 1.3463298082351685
+        },
+        "mean_difference_incorrect_minus_correct": 0.5834209322929382,
+        "median_difference_incorrect_minus_correct": 0.6746695637702942
+      },
+      "mutual_information": {
+        "correct_predictions": {
+          "count": 1678,
+          "mean": 0.010830213315784931,
+          "std": 0.0237474013119936,
+          "median": 0.001254041213542223,
+          "p90": 0.03264345973730087,
+          "p95": 0.05585281550884247,
+          "p99": 0.11135505139827728,
+          "minimum": 1.6397008195667695e-09,
+          "maximum": 0.22258597612380981
+        },
+        "incorrect_predictions": {
+          "count": 34,
+          "mean": 0.07424529641866684,
+          "std": 0.047553807497024536,
+          "median": 0.06157156825065613,
+          "p90": 0.1386399120092392,
+          "p95": 0.1501951962709427,
+          "p99": 0.17599335312843323,
+          "minimum": 0.0003822632133960724,
+          "maximum": 0.18457049131393433
+        },
+        "mean_difference_incorrect_minus_correct": 0.06341508030891418,
+        "median_difference_incorrect_minus_correct": 0.06031752750277519
+      }
+    }
+  },
+  "resnet18_ft": {
+    "accuracy": 0.9883177570093458,
+    "total_images": 1712,
+    "correct_predictions": 1692,
+    "incorrect_predictions": 20,
+    "prediction_flip_fraction": 0.014018691588785047,
+    "uncertainty_comparison": {
+      "predictive_entropy": {
+        "correct_predictions": {
+          "count": 1692,
+          "mean": 0.02089027129113674,
+          "std": 0.09915468096733093,
+          "median": 0.00010560733790043741,
+          "p90": 0.016762100160121918,
+          "p95": 0.08885028213262558,
+          "p99": 0.6228411197662354,
+          "minimum": 7.652322785850485e-13,
+          "maximum": 1.2187273502349854
+        },
+        "incorrect_predictions": {
+          "count": 20,
+          "mean": 0.5646626353263855,
+          "std": 0.2730519771575928,
+          "median": 0.6397663354873657,
+          "p90": 0.8164914846420288,
+          "p95": 1.031880497932434,
+          "p99": 1.0458530187606812,
+          "minimum": 0.000533543003257364,
+          "maximum": 1.0493462085723877
+        },
+        "mean_difference_incorrect_minus_correct": 0.5437723398208618,
+        "median_difference_incorrect_minus_correct": 0.6396607160568237
+      },
+      "mutual_information": {
+        "correct_predictions": {
+          "count": 1692,
+          "mean": 0.0007338560535572469,
+          "std": 0.0037946756929159164,
+          "median": 4.894063749816269e-06,
+          "p90": 0.000574058445636183,
+          "p95": 0.0024958252906799316,
+          "p99": 0.019777335226535797,
+          "minimum": -8.386950867134146e-08,
+          "maximum": 0.05940300226211548
+        },
+        "incorrect_predictions": {
+          "count": 20,
+          "mean": 0.023192228749394417,
+          "std": 0.01293207798153162,
+          "median": 0.020712584257125854,
+          "p90": 0.04093856364488602,
+          "p95": 0.04403435066342354,
+          "p99": 0.04626748338341713,
+          "minimum": 2.577167470008135e-05,
+          "maximum": 0.04682576656341553
+        },
+        "mean_difference_incorrect_minus_correct": 0.02245837263762951,
+        "median_difference_incorrect_minus_correct": 0.020707691088318825
+      }
+    }
+  }
+}

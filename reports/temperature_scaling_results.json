@@ -1,0 +1,322 @@
+{
+  "baseline_cnn": {
+    "model": "baseline_cnn",
+    "num_images": 1712,
+    "num_classes": 8,
+    "temperature": 0.9081997286380182,
+    "optimization_nll": 0.06384674457618565,
+    "predictions_unchanged": true,
+    "original": {
+      "accuracy": 0.9801401869158879,
+      "nll": 0.06436214001333189,
+      "brier_score": 0.031588231765811256,
+      "ece": 0.007265682001466544,
+      "mean_confidence": 0.9749865663753687,
+      "reliability_bins": [
+        {
+          "bin": 6,
+          "count": 1,
+          "mean_confidence": 0.3987147545543942,
+          "accuracy": 0.0,
+          "ece_contribution": 0.00023289413233317416
+        },
+        {
+          "bin": 7,
+          "count": 1,
+          "mean_confidence": 0.4643998295165486,
+          "accuracy": 1.0,
+          "ece_contribution": 0.0003128505668711749
+        },
+        {
+          "bin": 8,
+          "count": 6,
+          "mean_confidence": 0.5110969602769568,
+          "accuracy": 0.8333333333333334,
+          "ece_contribution": 0.0011293330831415064
+        },
+        {
+          "bin": 9,
+          "count": 13,
+          "mean_confidence": 0.5663532205624396,
+          "accuracy": 0.6923076923076923,
+          "ece_contribution": 0.0009564299840468951
+        },
+        {
+          "bin": 10,
+          "count": 16,
+          "mean_confidence": 0.6328878751612856,
+          "accuracy": 0.5625,
+          "ece_contribution": 0.0006578306089839779
+        },
+        {
+          "bin": 11,
+          "count": 13,
+          "mean_confidence": 0.6961496591875211,
+          "accuracy": 0.7692307692307693,
+          "ece_contribution": 0.0005549383356087767
+        },
+        {
+          "bin": 12,
+          "count": 20,
+          "mean_confidence": 0.7641501926717995,
+          "accuracy": 0.75,
+          "ece_contribution": 0.00016530598915653633
+        },
+        {
+          "bin": 13,
+          "count": 31,
+          "mean_confidence": 0.8317867472043627,
+          "accuracy": 0.8387096774193549,
+          "ece_contribution": 0.000125356797117264
+        },
+        {
+          "bin": 14,
+          "count": 61,
+          "mean_confidence": 0.904826537692954,
+          "accuracy": 0.9180327868852459,
+          "ece_contribution": 0.0004705497667814309
+        },
+        {
+          "bin": 15,
+          "count": 1550,
+          "mean_confidence": 0.995126290344211,
+          "accuracy": 0.9980645161290322,
+          "ece_contribution": 0.0026601927374258084
+        }
+      ]
+    },
+    "calibrated": {
+      "accuracy": 0.9801401869158879,
+      "nll": 0.06384674457618565,
+      "brier_score": 0.0314318451307312,
+      "ece": 0.006810506332338845,
+      "mean_confidence": 0.9784470286377823,
+      "reliability_bins": [
+        {
+          "bin": 7,
+          "count": 1,
+          "mean_confidence": 0.4134086438297042,
+          "accuracy": 0.0,
+          "ece_contribution": 0.00024147701158277112
+        },
+        {
+          "bin": 8,
+          "count": 5,
+          "mean_confidence": 0.5083692393502358,
+          "accuracy": 0.8,
+          "ece_contribution": 0.0008517253523649656
+        },
+        {
+          "bin": 9,
+          "count": 12,
+          "mean_confidence": 0.5685875858350545,
+          "accuracy": 0.6666666666666666,
+          "ece_contribution": 0.0006874701927449446
+        },
+        {
+          "bin": 10,
+          "count": 14,
+          "mean_confidence": 0.6336338378255197,
+          "accuracy": 0.7142857142857143,
+          "ece_contribution": 0.0006595363729221517
+        },
+        {
+          "bin": 11,
+          "count": 14,
+          "mean_confidence": 0.6967984005570935,
+          "accuracy": 0.5714285714285714,
+          "ece_contribution": 0.001025220565303335
+        },
+        {
+          "bin": 12,
+          "count": 15,
+          "mean_confidence": 0.766184654568957,
+          "accuracy": 0.8666666666666667,
+          "ece_contribution": 0.0008803914611364749
+        },
+        {
+          "bin": 13,
+          "count": 29,
+          "mean_confidence": 0.8348918511308507,
+          "accuracy": 0.7586206896551724,
+          "ece_contribution": 0.0012919764502305328
+        },
+        {
+          "bin": 14,
+          "count": 51,
+          "mean_confidence": 0.9073489829860977,
+          "accuracy": 0.9215686274509803,
+          "ece_contribution": 0.00042359922179264944
+        },
+        {
+          "bin": 15,
+          "count": 1571,
+          "mean_confidence": 0.99600097020134,
+          "accuracy": 0.9968173138128581,
+          "ece_contribution": 0.0007491097042610195
+        }
+      ]
+    },
+    "output_file": "/Users/niteshvenkat/Projects/medical-image-uncertainty/models/baseline_cnn_val_calibrated.npz"
+  },
+  "resnet18_ft": {
+    "model": "resnet18_ft",
+    "num_images": 1712,
+    "num_classes": 8,
+    "temperature": 1.239441199535007,
+    "optimization_nll": 0.037420300562514656,
+    "predictions_unchanged": true,
+    "original": {
+      "accuracy": 0.9877336448598131,
+      "nll": 0.038938431672521874,
+      "brier_score": 0.01746106014554337,
+      "ece": 0.004798829284231285,
+      "mean_confidence": 0.9903853647449737,
+      "reliability_bins": [
+        {
+          "bin": 7,
+          "count": 1,
+          "mean_confidence": 0.4279512483308404,
+          "accuracy": 1.0,
+          "ece_contribution": 0.00033414062597497636
+        },
+        {
+          "bin": 8,
+          "count": 4,
+          "mean_confidence": 0.4994061003140833,
+          "accuracy": 0.25,
+          "ece_contribution": 0.0005827245334441198
+        },
+        {
+          "bin": 9,
+          "count": 6,
+          "mean_confidence": 0.5677064667192462,
+          "accuracy": 0.6666666666666666,
+          "ece_contribution": 0.00034682313065684733
+        },
+        {
+          "bin": 10,
+          "count": 6,
+          "mean_confidence": 0.6294361766099862,
+          "accuracy": 0.5,
+          "ece_contribution": 0.0004536314600817273
+        },
+        {
+          "bin": 11,
+          "count": 12,
+          "mean_confidence": 0.6996214533367465,
+          "accuracy": 0.5833333333333334,
+          "ece_contribution": 0.0008151036448837371
+        },
+        {
+          "bin": 12,
+          "count": 3,
+          "mean_confidence": 0.7759614352497705,
+          "accuracy": 1.0,
+          "ece_contribution": 0.00039259094290343963
+        },
+        {
+          "bin": 13,
+          "count": 9,
+          "mean_confidence": 0.8351904099258672,
+          "accuracy": 0.7777777777777778,
+          "ece_contribution": 0.0003018187437691618
+        },
+        {
+          "bin": 14,
+          "count": 12,
+          "mean_confidence": 0.9029807143941281,
+          "accuracy": 0.75,
+          "ece_contribution": 0.0010722947270616454
+        },
+        {
+          "bin": 15,
+          "count": 1659,
+          "mean_confidence": 0.9987073471524894,
+          "accuracy": 0.9981916817359855,
+          "ece_contribution": 0.0004997014754556297
+        }
+      ]
+    },
+    "calibrated": {
+      "accuracy": 0.9877336448598131,
+      "nll": 0.037420300562514656,
+      "brier_score": 0.017394473041435383,
+      "ece": 0.006668090289811112,
+      "mean_confidence": 0.9872561146702823,
+      "reliability_bins": [
+        {
+          "bin": 6,
+          "count": 1,
+          "mean_confidence": 0.39287071708464805,
+          "accuracy": 1.0,
+          "ece_contribution": 0.0003546315904879392
+        },
+        {
+          "bin": 7,
+          "count": 1,
+          "mean_confidence": 0.4525406518007242,
+          "accuracy": 1.0,
+          "ece_contribution": 0.00031977765665845546
+        },
+        {
+          "bin": 8,
+          "count": 6,
+          "mean_confidence": 0.5055167501566565,
+          "accuracy": 0.16666666666666666,
+          "ece_contribution": 0.001187558703820058
+        },
+        {
+          "bin": 9,
+          "count": 7,
+          "mean_confidence": 0.5733417772419658,
+          "accuracy": 0.8571428571428571,
+          "ece_contribution": 0.0011604016117442986
+        },
+        {
+          "bin": 10,
+          "count": 12,
+          "mean_confidence": 0.6342167459777738,
+          "accuracy": 0.5,
+          "ece_contribution": 0.0009407715839563583
+        },
+        {
+          "bin": 11,
+          "count": 5,
+          "mean_confidence": 0.6999359086743415,
+          "accuracy": 0.8,
+          "ece_contribution": 0.00029224325737633913
+        },
+        {
+          "bin": 12,
+          "count": 7,
+          "mean_confidence": 0.7742912832150294,
+          "accuracy": 0.7142857142857143,
+          "ece_contribution": 0.0002453498729586481
+        },
+        {
+          "bin": 13,
+          "count": 11,
+          "mean_confidence": 0.8395799100601273,
+          "accuracy": 0.7272727272727273,
+          "ece_contribution": 0.0007215998894050235
+        },
+        {
+          "bin": 14,
+          "count": 23,
+          "mean_confidence": 0.9089003337279126,
+          "accuracy": 0.9565217391304348,
+          "ece_contribution": 0.0006397735538890254
+        },
+        {
+          "bin": 15,
+          "count": 1639,
+          "mean_confidence": 0.9979378632342834,
+          "accuracy": 0.9987797437461867,
+          "ece_contribution": 0.000805982569514967
+        }
+      ]
+    },
+    "output_file": "/Users/niteshvenkat/Projects/medical-image-uncertainty/models/resnet18_ft_val_calibrated.npz"
+  }
+}

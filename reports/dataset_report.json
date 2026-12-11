@@ -1,0 +1,150 @@
+{
+  "dataset": "BloodMNIST",
+  "medmnist_version": "3.0.2",
+  "image_size": 64,
+  "license": "CC BY 4.0",
+  "task": "multi-class",
+  "num_classes": 8,
+  "class_names": {
+    "0": "basophil",
+    "1": "eosinophil",
+    "2": "erythroblast",
+    "3": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+    "4": "lymphocyte",
+    "5": "monocyte",
+    "6": "neutrophil",
+    "7": "platelet"
+  },
+  "split_sizes": {
+    "train": 11959,
+    "val": 1712,
+    "test": 3421
+  },
+  "class_counts": {
+    "train": {
+      "basophil": 852,
+      "eosinophil": 2181,
+      "erythroblast": 1085,
+      "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)": 2026,
+      "lymphocyte": 849,
+      "monocyte": 993,
+      "neutrophil": 2330,
+      "platelet": 1643
+    },
+    "val": {
+      "basophil": 122,
+      "eosinophil": 312,
+      "erythroblast": 155,
+      "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)": 290,
+      "lymphocyte": 122,
+      "monocyte": 143,
+      "neutrophil": 333,
+      "platelet": 235
+    },
+    "test": {
+      "basophil": 244,
+      "eosinophil": 624,
+      "erythroblast": 311,
+      "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)": 579,
+      "lymphocyte": 243,
+      "monocyte": 284,
+      "neutrophil": 666,
+      "platelet": 470
+    }
+  },
+  "imbalance_ratio_train": 2.7444051825677267,
+  "leakage_overlap_counts": {
+    "train_val": 3,
+    "train_test": 5,
+    "val_test": 1
+  },
+  "train_mean_rgb": [
+    0.7960542314253033,
+    0.659596846379568,
+    0.6963490356662053
+  ],
+  "train_std_rgb": [
+    0.2232831116546881,
+    0.2546302584807862,
+    0.0947356967921484
+  ],
+  "seed": 42,
+  "statistics_computed_on": "train split only",
+  "overlap_details": {
+    "train_val": [
+      {
+        "a_index": 2835,
+        "b_index": 896,
+        "a_label": 1,
+        "b_label": 1
+      },
+      {
+        "a_index": 8530,
+        "b_index": 956,
+        "a_label": 1,
+        "b_label": 1
+      },
+      {
+        "a_index": 11443,
+        "b_index": 1485,
+        "a_label": 0,
+        "b_label": 0
+      }
+    ],
+    "train_test": [
+      {
+        "a_index": 7646,
+        "b_index": 1323,
+        "a_label": 1,
+        "b_label": 1
+      },
+      {
+        "a_index": 10505,
+        "b_index": 2664,
+        "a_label": 0,
+        "b_label": 0
+      },
+      {
+        "a_index": 4995,
+        "b_index": 2966,
+        "a_label": 0,
+        "b_label": 0
+      },
+      {
+        "a_index": 1018,
+        "b_index": 3126,
+        "a_label": 1,
+        "b_label": 6
+      },
+      {
+        "a_index": 4375,
+        "b_index": 3218,
+        "a_label": 0,
+        "b_label": 0
+      }
+    ],
+    "val_test": [
+      {
+        "a_index": 1593,
+        "b_index": 2491,
+        "a_label": 1,
+        "b_label": 1
+      }
+    ]
+  },
+  "label_conflicts": {
+    "pairs": [
+      {
+        "a_index": 1018,
+        "b_index": 3126,
+        "a_label": 1,
+        "b_label": 6
+      }
+    ],
+    "note": "Training index 1018 (eosinophil) and test index 3126 (neutrophil) have identical pixels but different labels. Both labels are retained as published. The official splits are unchanged."
+  },
+  "stage9_evaluation_variants": {
+    "full_test": "official test set",
+    "test_excluding_train_overlap": "official test set minus 5 indices in test_exclusion_indices.json"
+  }
+}

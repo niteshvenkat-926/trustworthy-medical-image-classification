@@ -1,0 +1,17 @@
+{
+  "model": "baseline_cnn",
+  "split": "test",
+  "T": 30,
+  "seed": 42,
+  "smoke": false,
+  "n_images": 3421,
+  "dropout_layers_active": 1,
+  "bn_buffers_unchanged": true,
+  "reproducible": true,
+  "accuracy_deterministic": 0.9742765273311897,
+  "accuracy_mc_mean": 0.974568839520608,
+  "fraction_images_with_prediction_flip": 0.0686933645133002,
+  "mean_predictive_entropy_correct": 0.09404423087835312,
+  "mean_predictive_entropy_incorrect": 0.6825459599494934,
+  "median_mutual_information": 0.0016582924872636795
+}

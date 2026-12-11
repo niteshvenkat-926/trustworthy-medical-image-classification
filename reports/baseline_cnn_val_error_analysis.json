@@ -1,0 +1,119 @@
+{
+  "split": "val",
+  "total": 1712,
+  "errors": 34,
+  "error_rate": 0.01985981308411215,
+  "confident_threshold": 0.9,
+  "confident_errors": 6,
+  "per_class_recall": {
+    "basophil": 0.9918032786885246,
+    "eosinophil": 0.9967948717948718,
+    "erythroblast": 0.9870967741935484,
+    "immature granulocytes": 0.9344827586206896,
+    "lymphocyte": 0.9918032786885246,
+    "monocyte": 0.993006993006993,
+    "neutrophil": 0.972972972972973,
+    "platelet": 1.0
+  },
+  "top_confusions": [
+    {
+      "true": "immature granulocytes",
+      "predicted": "neutrophil",
+      "count": 10
+    },
+    {
+      "true": "neutrophil",
+      "predicted": "immature granulocytes",
+      "count": 6
+    },
+    {
+      "true": "immature granulocytes",
+      "predicted": "erythroblast",
+      "count": 5
+    },
+    {
+      "true": "immature granulocytes",
+      "predicted": "basophil",
+      "count": 3
+    },
+    {
+      "true": "neutrophil",
+      "predicted": "erythroblast",
+      "count": 2
+    }
+  ],
+  "most_confident_errors": [
+    {
+      "val_index": 1704,
+      "true": "immature granulocytes",
+      "predicted": "erythroblast",
+      "confidence": 0.9999275207519531
+    },
+    {
+      "val_index": 1579,
+      "true": "immature granulocytes",
+      "predicted": "erythroblast",
+      "confidence": 0.9997768998146057
+    },
+    {
+      "val_index": 1616,
+      "true": "lymphocyte",
+      "predicted": "erythroblast",
+      "confidence": 0.944729745388031
+    },
+    {
+      "val_index": 3,
+      "true": "neutrophil",
+      "predicted": "monocyte",
+      "confidence": 0.923721194267273
+    },
+    {
+      "val_index": 739,
+      "true": "immature granulocytes",
+      "predicted": "erythroblast",
+      "confidence": 0.9163840413093567
+    },
+    {
+      "val_index": 1281,
+      "true": "neutrophil",
+      "predicted": "immature granulocytes",
+      "confidence": 0.9055562019348145
+    },
+    {
+      "val_index": 983,
+      "true": "monocyte",
+      "predicted": "immature granulocytes",
+      "confidence": 0.8889015913009644
+    },
+    {
+      "val_index": 524,
+      "true": "immature granulocytes",
+      "predicted": "basophil",
+      "confidence": 0.8721482753753662
+    },
+    {
+      "val_index": 1396,
+      "true": "neutrophil",
+      "predicted": "immature granulocytes",
+      "confidence": 0.8663185834884644
+    },
+    {
+      "val_index": 82,
+      "true": "neutrophil",
+      "predicted": "immature granulocytes",
+      "confidence": 0.8310650587081909
+    },
+    {
+      "val_index": 1179,
+      "true": "erythroblast",
+      "predicted": "monocyte",
+      "confidence": 0.821162760257721
+    },
+    {
+      "val_index": 1649,
+      "true": "immature granulocytes",
+      "predicted": "neutrophil",
+      "confidence": 0.8119753003120422
+    }
+  ]
+}

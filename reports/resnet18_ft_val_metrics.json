@@ -1,0 +1,142 @@
+{
+  "model": "resnet18_ft",
+  "split": "val",
+  "checkpoint_epoch": 16,
+  "accuracy": 0.9877336448598131,
+  "macro_precision": 0.986317318042946,
+  "macro_recall": 0.9891073168895522,
+  "macro_f1": 0.9876491947784849,
+  "macro_roc_auc_ovr": 0.999745922757022,
+  "per_class": {
+    "basophil": {
+      "precision": 1.0,
+      "recall": 0.9918032786885246,
+      "f1": 0.9958847736625515,
+      "support": 122
+    },
+    "eosinophil": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 312
+    },
+    "erythroblast": {
+      "precision": 0.9935064935064936,
+      "recall": 0.9870967741935484,
+      "f1": 0.9902912621359223,
+      "support": 155
+    },
+    "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)": {
+      "precision": 0.9790940766550522,
+      "recall": 0.9689655172413794,
+      "f1": 0.9740034662045061,
+      "support": 290
+    },
+    "lymphocyte": {
+      "precision": 0.9606299212598425,
+      "recall": 1.0,
+      "f1": 0.9799196787148594,
+      "support": 122
+    },
+    "monocyte": {
+      "precision": 0.9724137931034482,
+      "recall": 0.986013986013986,
+      "f1": 0.9791666666666666,
+      "support": 143
+    },
+    "neutrophil": {
+      "precision": 0.9848942598187311,
+      "recall": 0.978978978978979,
+      "f1": 0.9819277108433735,
+      "support": 333
+    },
+    "platelet": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 235
+    }
+  },
+  "confusion_matrix": [
+    [
+      121,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      312,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      153,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      281,
+      1,
+      2,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      122,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      141,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      0,
+      1,
+      326,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      235
+    ]
+  ]
+}

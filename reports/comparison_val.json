@@ -1,0 +1,235 @@
+{
+  "split": "val",
+  "n": 1712,
+  "baseline_accuracy": 0.9801401869158879,
+  "resnet18_accuracy": 0.9877336448598131,
+  "accuracy_difference_resnet_minus_baseline": 0.007593457943925186,
+  "bootstrap_95ci_accuracy_difference": [
+    0.0017523364485980686,
+    0.014018691588785104
+  ],
+  "bootstrap_resamples": 2000,
+  "paired_counts": {
+    "both_correct": 1669,
+    "both_wrong": 12,
+    "fixed_by_resnet18": 22,
+    "regressed_by_resnet18": 9
+  },
+  "mcnemar_exact_p": 0.029449373483657837,
+  "f1_threshold_for_status": 0.01,
+  "per_class": [
+    {
+      "class": "basophil",
+      "support": 122,
+      "baseline": {
+        "precision": 0.968,
+        "recall": 0.9918032786885246,
+        "f1": 0.9797570850202428
+      },
+      "resnet18": {
+        "precision": 1.0,
+        "recall": 0.9918032786885246,
+        "f1": 0.9958847736625513
+      },
+      "delta_f1": 0.016127688642308513,
+      "delta_recall": 0.0,
+      "delta_precision": 0.03200000000000003,
+      "status": "improved",
+      "fixed_images": 1,
+      "regressed_images": 1
+    },
+    {
+      "class": "eosinophil",
+      "support": 312,
+      "baseline": {
+        "precision": 1.0,
+        "recall": 0.9967948717948718,
+        "f1": 0.9983948635634029
+      },
+      "resnet18": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "delta_f1": 0.0016051364365970988,
+      "delta_recall": 0.0032051282051281937,
+      "delta_precision": 0.0,
+      "status": "similar",
+      "fixed_images": 1,
+      "regressed_images": 0
+    },
+    {
+      "class": "erythroblast",
+      "support": 155,
+      "baseline": {
+        "precision": 0.9503105590062112,
+        "recall": 0.9870967741935484,
+        "f1": 0.9683544303797468
+      },
+      "resnet18": {
+        "precision": 0.9935064935064936,
+        "recall": 0.9870967741935484,
+        "f1": 0.9902912621359222
+      },
+      "delta_f1": 0.021936831756175446,
+      "delta_recall": 0.0,
+      "delta_precision": 0.04319593450028236,
+      "status": "improved",
+      "fixed_images": 1,
+      "regressed_images": 1
+    },
+    {
+      "class": "immature granulocytes",
+      "support": 290,
+      "baseline": {
+        "precision": 0.9713261648745519,
+        "recall": 0.9344827586206896,
+        "f1": 0.9525483304042178
+      },
+      "resnet18": {
+        "precision": 0.9790940766550522,
+        "recall": 0.9689655172413794,
+        "f1": 0.9740034662045061
+      },
+      "delta_f1": 0.02145513580028824,
+      "delta_recall": 0.034482758620689724,
+      "delta_precision": 0.007767911780500292,
+      "status": "improved",
+      "fixed_images": 14,
+      "regressed_images": 4
+    },
+    {
+      "class": "lymphocyte",
+      "support": 122,
+      "baseline": {
+        "precision": 0.9918032786885246,
+        "recall": 0.9918032786885246,
+        "f1": 0.9918032786885246
+      },
+      "resnet18": {
+        "precision": 0.9606299212598425,
+        "recall": 1.0,
+        "f1": 0.9799196787148594
+      },
+      "delta_f1": -0.011883599973665171,
+      "delta_recall": 0.008196721311475419,
+      "delta_precision": -0.031173357428682102,
+      "status": "worsened",
+      "fixed_images": 1,
+      "regressed_images": 0
+    },
+    {
+      "class": "monocyte",
+      "support": 143,
+      "baseline": {
+        "precision": 0.9861111111111112,
+        "recall": 0.993006993006993,
+        "f1": 0.9895470383275262
+      },
+      "resnet18": {
+        "precision": 0.9724137931034482,
+        "recall": 0.986013986013986,
+        "f1": 0.9791666666666666
+      },
+      "delta_f1": -0.010380371660859589,
+      "delta_recall": -0.006993006993006978,
+      "delta_precision": -0.01369731800766294,
+      "status": "worsened",
+      "fixed_images": 0,
+      "regressed_images": 1
+    },
+    {
+      "class": "neutrophil",
+      "support": 333,
+      "baseline": {
+        "precision": 0.9700598802395209,
+        "recall": 0.972972972972973,
+        "f1": 0.9715142428785607
+      },
+      "resnet18": {
+        "precision": 0.9848942598187311,
+        "recall": 0.978978978978979,
+        "f1": 0.9819277108433735
+      },
+      "delta_f1": 0.010413467964812795,
+      "delta_recall": 0.006006006006005982,
+      "delta_precision": 0.014834379579210188,
+      "status": "improved",
+      "fixed_images": 4,
+      "regressed_images": 2
+    },
+    {
+      "class": "platelet",
+      "support": 235,
+      "baseline": {
+        "precision": 0.9957627118644068,
+        "recall": 1.0,
+        "f1": 0.9978768577494692
+      },
+      "resnet18": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "delta_f1": 0.002123142250530785,
+      "delta_recall": 0.0,
+      "delta_precision": 0.004237288135593209,
+      "status": "similar",
+      "fixed_images": 0,
+      "regressed_images": 0
+    }
+  ],
+  "largest_confusion_changes": [
+    {
+      "change": -5,
+      "true": "immature granulocytes",
+      "predicted": "neutrophil"
+    },
+    {
+      "change": -4,
+      "true": "immature granulocytes",
+      "predicted": "erythroblast"
+    },
+    {
+      "change": -3,
+      "true": "immature granulocytes",
+      "predicted": "basophil"
+    },
+    {
+      "change": 2,
+      "true": "immature granulocytes",
+      "predicted": "monocyte"
+    },
+    {
+      "change": 2,
+      "true": "monocyte",
+      "predicted": "lymphocyte"
+    },
+    {
+      "change": -2,
+      "true": "neutrophil",
+      "predicted": "erythroblast"
+    },
+    {
+      "change": -1,
+      "true": "basophil",
+      "predicted": "immature granulocytes"
+    },
+    {
+      "change": 1,
+      "true": "basophil",
+      "predicted": "lymphocyte"
+    },
+    {
+      "change": -1,
+      "true": "eosinophil",
+      "predicted": "basophil"
+    },
+    {
+      "change": 1,
+      "true": "erythroblast",
+      "predicted": "lymphocyte"
+    }
+  ],
+  "caveat": "Both checkpoints were selected on this validation split. These results are descriptive. Final claims require the test split in Stage 9."
+}
