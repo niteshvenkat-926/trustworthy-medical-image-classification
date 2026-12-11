@@ -219,7 +219,7 @@ if uploaded_file is not None:
                 probability_df[
                     ["Blood Cell Class", "Probability (%)"]
                 ],
-                use_container_width=True,
+                width="stretch",
                 hide_index=True,
             )
 

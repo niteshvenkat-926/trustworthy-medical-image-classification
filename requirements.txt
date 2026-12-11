@@ -7,3 +7,4 @@ Pillow
 scikit-learn
 scipy
 medmnist==3.0.2
+matplotlib
